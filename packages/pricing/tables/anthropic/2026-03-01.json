@@ -1,0 +1,23 @@
+{
+  "vendor": "anthropic",
+  "effective_from": "2026-03-01T00:00:00Z",
+  "effective_to": null,
+  "source_url": "https://www.anthropic.com/pricing",
+  "retrieved_at": "2026-03-02T14:22:00Z",
+  "retrieved_by": "manual",
+  "sha256": "TBD",
+  "rates": {
+    "claude-sonnet-4-5-20250929": {
+      "input_per_mtok": 3,
+      "output_per_mtok": 15,
+      "cache_write_per_mtok": 3.75,
+      "cache_read_per_mtok": 0.3
+    }
+  },
+  "family_fallbacks": {
+    "claude-sonnet-*": {
+      "input_per_mtok": 3,
+      "output_per_mtok": 15
+    }
+  }
+}

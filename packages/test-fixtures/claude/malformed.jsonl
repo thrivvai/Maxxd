@@ -1,0 +1,3 @@
+{"type":"session_started","session_id":"s-1","timestamp":"2026-04-13T10:00:00Z"}
+{"type":"assistant_turn","session_id":"s-1","timestamp":"2026-04-13T10:00:10Z"
+{"type":"session_ended","session_id":"s-1","timestamp":"2026-04-13T10:00:30Z"}
