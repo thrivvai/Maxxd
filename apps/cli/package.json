@@ -1,0 +1,12 @@
+{
+  "name": "@maxxd/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "maxxd": "bin/maxxd.mjs"
+  },
+  "scripts": {
+    "scan": "node ./bin/maxxd.mjs scan ../../packages/test-fixtures/claude"
+  }
+}

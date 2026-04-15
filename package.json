@@ -1,0 +1,19 @@
+{
+  "name": "maxxd",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Maxxd: local-first forensic spend intelligence for AI coding.",
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev --parallel",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.8",
+    "typescript": "^5.8.3",
+    "vitest": "^2.1.9"
+  }
+}
